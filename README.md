@@ -11,9 +11,3 @@ A simple content-based movie recommender system using MovieLens dataset.
 - Python
 - Pandas
 - Scikit-learn
-
-## ▶️ How to Run
-
-```bash
-pip install -r requirements.txt
-python movie_recommender.py
